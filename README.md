@@ -6,6 +6,7 @@ Blog: https://matintellect.com/en
 
 ### Articles
 
+- [AI audit: trace the handoff before you automate it](https://github.com/MatIntellect/posts/blob/main/ai-audit-spot-business-losses.md) · [original](https://matintellect.com/en/posts/ai-audit-spot-business-losses)
 - [AI consulting prep: Rehearse one CRM write before the first call](https://github.com/MatIntellect/posts/blob/main/ai-consulting-what-to-prepare.md) · [original](https://matintellect.com/en/posts/ai-consulting-what-to-prepare)
 - [AI agents on a Mac: tracing the model request in Telegram Dictator](https://github.com/MatIntellect/posts/blob/main/ai-agents-mac-telegram-dictator.md) · [original](https://matintellect.com/en/posts/ai-agents-mac-telegram-dictator)
 - [Voice AI agent: test the tool call before you build the voice app](https://github.com/MatIntellect/posts/blob/main/voice-ai-agent-work.md) · [original](https://matintellect.com/en/posts/voice-ai-agent-work)

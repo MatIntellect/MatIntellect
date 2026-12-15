@@ -6,6 +6,7 @@ Blog: https://matintellect.com/en
 
 ### Articles
 
+- [Conversion funnel: how social comments bring in an audience](https://github.com/MatIntellect/posts/blob/main/conversion-funnel-social-comments.md) · [original](https://matintellect.com/en/posts/conversion-funnel-social-comments)
 - [How RAG systems work: test what each answer can actually cite](https://github.com/MatIntellect/posts/blob/main/how-rag-systems-work.md) · [original](https://matintellect.com/en/posts/how-rag-systems-work)
 - [AI development for Telegram: Keep the result when delivery fails](https://github.com/MatIntellect/posts/blob/main/connect-ai-to-telegram.md) · [original](https://matintellect.com/en/posts/connect-ai-to-telegram)
 - [AI audit: trace the handoff before you automate it](https://github.com/MatIntellect/posts/blob/main/ai-audit-spot-business-losses.md) · [original](https://matintellect.com/en/posts/ai-audit-spot-business-losses)

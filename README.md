@@ -2,7 +2,7 @@
 
 I'm Mat. 10 years leading IT projects. Now I build AI systems and write about how it works in practice.
 
-Blog: https://matintellect.com/en
+Site: https://matintellect.com/en
 
 ### Articles
 
